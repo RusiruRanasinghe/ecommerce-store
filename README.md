@@ -1,0 +1,1 @@
+A full-stack, production-ready e-commerce application
